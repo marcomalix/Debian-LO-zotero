@@ -1,0 +1,13 @@
+# LibreOffice installation
+
+flatpak Installation libreoffice
+
+# Zotero installation (https://www.zotero.org/support/installation)
+
+Debian/Ubuntu-based Distros
+
+A longtime community member maintains zotero-deb (https://github.com/retorquere/zotero-deb), a lightweight wrapper for the official tarball that uses apt for installation and updates. If you're not comfortable installing tarballs or are having trouble following the above instructions, this is what we recommend using.
+
+# zotero plug in integration to libreoffice
+
+Go to /usr/lib/zotero/integration/libreoffice/, clic on "Zotero_LibreOffice_Integration.oxt"
